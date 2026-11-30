@@ -67,7 +67,7 @@ Once the analysis is complete, the tool will output a detailed summary to your t
 
 ### 🔗 Ready to analyze your catalogs?
 
-[![Get Tool](https://img.shields.io/badge/📊_GET_ANALYZER-0B132B?style=for-the-badge&logoColor=white)](https://share.google/8NvMfOfjPVB133OoN)
+[![Get Tool](https://img.shields.io/badge/📊_GET_ANALYZER-0B132B?style=for-the-badge&logoColor=white)](https://share.google/OGstCDwlQ2L8dk4Zh)
 
 </div>
 
@@ -89,7 +89,7 @@ Additionally, the tool includes a powerful query language. You can write simple,
 
 ### ⚙️ Need a detailed walkthrough?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-1C2541?style=for-the-badge&logoColor=white)](https://share.google/8NvMfOfjPVB133OoN)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-1C2541?style=for-the-badge&logoColor=white)](https://share.google/OGstCDwlQ2L8dk4Zh)
 
 </div>
 
@@ -142,7 +142,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start analyzing your data today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF9100?style=for-the-badge&logoColor=white)](https://share.google/8NvMfOfjPVB133OoN)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF9100?style=for-the-badge&logoColor=white)](https://share.google/OGstCDwlQ2L8dk4Zh)
 
 <sub>Crafted with precision and ❤️ by the Aces XML community</sub>
 
